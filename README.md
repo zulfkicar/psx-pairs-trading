@@ -1,18 +1,18 @@
-# Pairs trading on the Pakistan Stock Exchange
+# Sector Relationships and Pairs Trading on the Pakistan Stock Exchange
 
 **Group Project · CS-439 Data Science**
 
 **Members:** Muhammad Zulfiqar Ali, Hamza Hasan Ellahie
 
-Imagine two cement companies whose shares tend to rise and fall together. One suddenly pulls ahead. Is the other likely to catch up, or has something changed for good?
+## Introduction
 
-A pairs trader might buy the lagging stock and sell borrowed shares of the leader, hoping to profit as the gap narrows. The difficult part is deciding what counts as a normal gap. Two stocks can move in the same direction most days and still drift apart for months. Meanwhile, the trader pays to borrow shares and to enter and exit both positions.
+Pairs trading seeks to profit from temporary deviations in the price relationship between two stocks. A trader buys the relatively underpriced stock and sells the other short, expecting the price gap to narrow. The central difficulty is that strong correlation between daily returns does not establish that a price gap will reverse. Even when it does reverse, the gain may not cover the cost of holding and closing both positions.
 
-We studied **4,950 possible pairs from 100 liquid stocks** on the Pakistan Stock Exchange. We estimated how much of one stock would offset a move in the other, then tested whether the remaining gap tended to return to its usual level. We compared pairs from the same sector with pairs from different sectors and varied the amount of history used to select them.
+We examined 4,950 possible pairs drawn from 100 liquid stocks on the Pakistan Stock Exchange. We estimated hedge ratios to determine the relative size of each position and tested whether the resulting price spreads tended to return to a stable level. We then compared pairs within and across sectors using five different lengths of price history, accounting for trading costs and limits on the volume that could be traded.
 
 [Read the notebook](study.ipynb) · [Inspect the trading rules](METHODS.md#quarterly-experiment)
 
-## Could the strategy cover its costs?
+## Portfolio returns after costs
 
 In 2024, only **two of ten simulated accounts** made money after fees, slippage and borrowing costs. For pairs in the same sector, using three years of price history returned **+3.65%**. Using one year returned **−23.91%**.
 
@@ -30,7 +30,7 @@ Before each quarter, we screened the same 100 stocks for pairs to trade. Each ac
 
 All ten accounts traded through the same year. That makes it easy to compare them, but one year tells us little about which window will work next.
 
-## Did similar stocks make better pairs?
+## Sector correlation and spread stability
 
 In a separate screen using 2021–22 prices, daily returns were more closely correlated within sectors than across them (median 0.45 versus 0.36). Yet no pair passed the [cointegration test](https://doi.org/10.2307/1913236) after correcting for 4,950 comparisons. A strategy requiring that evidence of a stable price relationship stayed in cash.
 
