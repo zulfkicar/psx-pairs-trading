@@ -4,7 +4,7 @@
 
 **Members:** Muhammad Zulfiqar Ali, Hamza Hasan Ellahie
 
-When two stocks that usually move together drift apart, does the gap close enough to cover trading costs?
+A pairs trade buys one stock and sells another short when their usual price relationship changes. The trade can lose money if the gap keeps widening or takes too long to close. We tested whether choosing stocks from the same sector and varying the amount of price history improved returns after trading costs.
 
 In 2024, only **two of ten simulated accounts** made money after fees, slippage and borrowing costs. For pairs in the same sector, using three years of price history returned **+3.65%**. Using one year returned **−23.91%**.
 
