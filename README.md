@@ -4,11 +4,17 @@
 
 **Members:** Muhammad Zulfiqar Ali, Hamza Hasan Ellahie
 
-A pairs trade buys one stock and sells another short when their usual price relationship changes. The trade can lose money if the gap keeps widening or takes too long to close. We tested whether choosing stocks from the same sector and varying the amount of price history improved returns after trading costs.
+Imagine two cement companies whose shares tend to rise and fall together. One suddenly pulls ahead. Is the other likely to catch up, or has something changed for good?
+
+A pairs trader might buy the lagging stock and sell borrowed shares of the leader, hoping to profit as the gap narrows. The difficult part is deciding what counts as a normal gap. Two stocks can move in the same direction most days and still drift apart for months. Meanwhile, the trader pays to borrow shares and to enter and exit both positions.
+
+We studied **4,950 possible pairs from 100 liquid stocks** on the Pakistan Stock Exchange. We estimated how much of one stock would offset a move in the other, then tested whether the remaining gap tended to return to its usual level. We compared pairs from the same sector with pairs from different sectors and varied the amount of history used to select them.
+
+[Read the notebook](study.ipynb) · [Inspect the trading rules](METHODS.md#quarterly-experiment)
+
+## Could the strategy cover its costs?
 
 In 2024, only **two of ten simulated accounts** made money after fees, slippage and borrowing costs. For pairs in the same sector, using three years of price history returned **+3.65%**. Using one year returned **−23.91%**.
-
-## How much history mattered
 
 Before each quarter, we screened the same 100 stocks for pairs to trade. Each account started with PKR 1 million and could hold up to five pairs at a time. We kept the trading rules fixed and varied how far back we looked.
 
