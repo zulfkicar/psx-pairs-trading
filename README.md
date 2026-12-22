@@ -1,12 +1,16 @@
 # Pairs trading on the Pakistan Stock Exchange
 
+**Group Project · CS-439 Data Science**
+
+**Members:** Muhammad Zulfiqar Ali, Hamza Hasan Ellahie
+
 When two stocks that usually move together drift apart, does the gap close enough to cover trading costs?
 
 In 2024, only **two of ten simulated accounts** made money after fees, slippage and borrowing costs. For pairs in the same sector, using three years of price history returned **+3.65%**. Using one year returned **−23.91%**.
 
 ## How much history mattered
 
-Before each quarter, I screened the same 100 stocks for pairs to trade. Each account started with PKR 1 million and could hold up to five pairs at a time. I kept the trading rules fixed and varied how far back I looked.
+Before each quarter, we screened the same 100 stocks for pairs to trade. Each account started with PKR 1 million and could hold up to five pairs at a time. We kept the trading rules fixed and varied how far back we looked.
 
 | Price history | Same sector | Across sectors |
 |---|---:|---:|
@@ -24,7 +28,7 @@ All ten accounts traded through the same year. That makes it easy to compare the
 
 In a separate screen using 2021–22 prices, daily returns were more closely correlated within sectors than across them (median 0.45 versus 0.36). Yet no pair passed the [cointegration test](https://doi.org/10.2307/1913236) after correcting for 4,950 comparisons. A strategy requiring that evidence of a stable price relationship stayed in cash.
 
-I also tried trading the five most correlated eligible pairs in each group, with thresholds chosen in 2023. In 2024, the same-sector basket lost 4.16% after fees. The cross-sector basket gained 0.42%, but doubling fees from 15 to 30 basis points per leg turned that into a 1.27% loss.
+We also tried trading the five most correlated eligible pairs in each group, with thresholds chosen in 2023. In 2024, the same-sector basket lost 4.16% after fees. The cross-sector basket gained 0.42%, but doubling fees from 15 to 30 basis points per leg turned that into a 1.27% loss.
 
 [Read the notebook](study.ipynb) · [View the sector correlation maps](sector-correlations.png) · [See execution assumptions](METHODS.md#quarterly-experiment)
 
@@ -41,4 +45,4 @@ This runs the notebook on 24 simulated stocks and leaves the saved historical re
 
 ## Data
 
-I used daily quotations from Business Recorder (KhiStocks), sector classifications and corporate action notices from the Pakistan Stock Exchange, and PSXData for a cross-check. The raw quotes are not included. See the [historical input format](METHODS.md#data), [run instructions](METHODS.md#run-locally) and [corporate action ledger](actions.csv).
+We used daily quotations from Business Recorder (KhiStocks), sector classifications and corporate action notices from the Pakistan Stock Exchange, and PSXData for a cross-check. The raw quotes are not included. See the [historical input format](METHODS.md#data), [run instructions](METHODS.md#run-locally) and [corporate action ledger](actions.csv).
