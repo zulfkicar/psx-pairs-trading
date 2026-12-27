@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 335" width="980" height="335" role="img" aria-labelledby="title desc">
+<title id="title">First GHNI / GHNL trade of 2024</title>
+<desc id="desc">The 14 February signal became a trade on 15 February. The 29 April exit signal closed the trade on 30 April. Long and short contributions plus fees gave a 3.42 percent loss.</desc>
+<rect x="0" y="0" width="980" height="335" rx="0" fill="#fffefa" stroke="none" stroke-width="1"/>
+<text x="24" y="32" text-anchor="start" font-size="23" font-family="Consolas, Liberation Mono, monospace" fill="#23242a" font-weight="bold">GHNI / GHNL</text>
+<text x="953" y="32" text-anchor="end" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#24506c">First trade of 2024   /   Events not to scale</text>
+<path d="M107 121 L864 121" fill="none" stroke="#23242a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M327 121 L864 121" fill="none" stroke="#24506c" stroke-width="6" stroke-linejoin="round"/>
+<text x="107" y="77" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a" font-weight="bold">Entry signal</text>
+<text x="107" y="102" text-anchor="middle" font-size="18" font-family="Consolas, Liberation Mono, monospace" fill="#23242a">14 Feb</text>
+<circle cx="107" cy="121" r="8" fill="white" stroke="#23242a" stroke-width="2"/>
+<text x="107" y="161" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">z = −2.04</text>
+<text x="327" y="77" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#24506c" font-weight="bold">Open trade</text>
+<text x="327" y="102" text-anchor="middle" font-size="18" font-family="Consolas, Liberation Mono, monospace" fill="#23242a">15 Feb</text>
+<rect x="319" y="113" width="16" height="16" rx="0" fill="#24506c" stroke="none" stroke-width="1"/>
+<text x="327" y="161" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">Buy GHNI, short GHNL</text>
+<text x="646" y="77" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a" font-weight="bold">Exit signal</text>
+<text x="646" y="102" text-anchor="middle" font-size="18" font-family="Consolas, Liberation Mono, monospace" fill="#23242a">29 Apr</text>
+<circle cx="646" cy="121" r="8" fill="white" stroke="#23242a" stroke-width="2"/>
+<text x="646" y="161" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">z = +0.05</text>
+<text x="864" y="77" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#24506c" font-weight="bold">Close trade</text>
+<text x="864" y="102" text-anchor="middle" font-size="18" font-family="Consolas, Liberation Mono, monospace" fill="#23242a">30 Apr</text>
+<rect x="856" y="113" width="16" height="16" rx="0" fill="#24506c" stroke="none" stroke-width="1"/>
+<text x="864" y="161" text-anchor="middle" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">Exit both legs</text>
+<text x="23" y="202" text-anchor="start" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a" font-weight="bold">Contribution to the trade return</text>
+<text x="955" y="202" text-anchor="end" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#24506c">Percentage points</text>
+<path d="M23 213 L955 213" fill="none" stroke="#b9b6a9" stroke-width="1" stroke-linejoin="round"/>
+<text x="24" y="247" text-anchor="start" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">GHNI gain</text>
+<text x="24" y="287" text-anchor="start" font-size="31" font-family="Consolas, Liberation Mono, monospace" fill="#24506c" font-weight="bold">35.66</text>
+<text x="261" y="247" text-anchor="start" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">GHNL loss</text>
+<text x="261" y="287" text-anchor="start" font-size="31" font-family="Consolas, Liberation Mono, monospace" fill="#9a421f" font-weight="bold">38.67</text>
+<text x="514" y="247" text-anchor="start" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">Trading fees</text>
+<text x="514" y="287" text-anchor="start" font-size="31" font-family="Consolas, Liberation Mono, monospace" fill="#9a421f" font-weight="bold">0.41</text>
+<text x="769" y="247" text-anchor="start" font-size="18" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a" font-weight="bold">Net return</text>
+<text x="769" y="287" text-anchor="start" font-size="31" font-family="Consolas, Liberation Mono, monospace" fill="#9a421f" font-weight="bold">−3.42%</text>
+<text x="210" y="279" text-anchor="middle" font-size="28" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">−</text>
+<text x="460" y="279" text-anchor="middle" font-size="28" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">−</text>
+<text x="694" y="279" text-anchor="middle" font-size="28" font-family="Arial, Liberation Sans, sans-serif" fill="#23242a">=</text>
+<text x="23" y="321" text-anchor="start" font-size="17" font-family="Arial, Liberation Sans, sans-serif" fill="#24506c">Signals use closing prices. Orders wait for the next close when both shares trade.</text>
+</svg>

@@ -4,19 +4,25 @@
 
 **Members:** Muhammad Zulfiqar Ali, Hamza Hasan Ellahie
 
-## Introduction
+Two stocks can move together for years and then drift apart. In pairs trading, we buy the stock that looks cheaper relative to its partner and short the other. We tested whether the gap closed often enough to cover trading and borrowing costs on the Pakistan Stock Exchange.
 
-Pairs trading seeks to profit from temporary deviations in the price relationship between two stocks. A trader buys the relatively underpriced stock and sells the other short, expecting the price gap to narrow. The central difficulty is that strong correlation between daily returns does not establish that a price gap will reverse. Even when it does reverse, the gain may not cover the cost of holding and closing both positions.
+We ranked stocks by daily trading value and kept 100 ordinary shares. That gave us **4,950 possible pairs**. We measured how closely their daily returns moved together. We also used a cointegration test to check whether the spread between their log prices tended to return to a stable level.
 
-We examined 4,950 possible pairs drawn from 100 liquid stocks on the Pakistan Stock Exchange. We estimated hedge ratios to determine the relative size of each position and tested whether the resulting price spreads tended to return to a stable level. We then compared pairs within and across sectors using five different lengths of price history, accounting for trading costs and limits on the volume that could be traded.
+## From prices to trades
 
-[Read the notebook](study.ipynb) · [Inspect the trading rules](METHODS.md#quarterly-experiment)
+We estimated a hedge ratio for each pair to decide how much of each stock to hold. We then compared the gap, or spread, with its average over the previous 60 observations. When it moved two standard deviations away, we placed an order for the next close when both shares traded.
 
-## Portfolio returns after costs
+![GHNI and GHNL: the 14 February signal led to a trade on 15 February. A 29 April signal closed it on 30 April at a 3.42% loss.](trade.svg)
 
-In 2024, only **two of ten simulated accounts** made money after fees, slippage and borrowing costs. For pairs in the same sector, using three years of price history returned **+3.65%**. Using one year returned **−23.91%**.
+This [fixed-pair example](study.ipynb) shows why a return to the average spread didn’t guarantee a profit. The loss on the short position exceeded the gain on the long position even before fees. As in [Gatev et al.](https://academic.oup.com/rfs/article/19/3/797/1646694), we kept the period used to select pairs separate from the trading period.
 
-Before each quarter, we screened the same 100 stocks for pairs to trade. Each account started with PKR 1 million and could hold up to five pairs at a time. We kept the trading rules fixed and varied how far back we looked.
+## Quarterly portfolios
+
+Before each quarter of 2024, we repeated the search using six months to three years of price history. We simulated a PKR 1 million account for each combination of sector group and history length. Each could hold up to five pairs. We limited trade sizes to 1% of daily trading value and included fees, slippage and borrowing costs.
+
+## Results
+
+Only **two of ten simulated portfolios** made money. For stocks in the same sector, using three years of prices returned **3.65%**, while using one year lost **23.91%**.
 
 | Price history | Same sector | Across sectors |
 |---|---:|---:|
@@ -26,29 +32,12 @@ Before each quarter, we screened the same 100 stocks for pairs to trade. Each ac
 | 24 months | −5.44% | −12.27% |
 | 36 months | +3.65% | −6.00% |
 
-![Cumulative returns and drawdowns for each account in 2024](walk-forward.png)
+![Returns and losses from previous peaks for each portfolio in 2024](walk-forward.png)
 
-All ten accounts traded through the same year. That makes it easy to compare them, but one year tells us little about which window will work next.
+## What the sector comparison showed
 
-## Sector correlation and spread stability
+In a separate screen using 2021–22 data, median daily correlation was 0.45 within sectors and 0.36 across sectors. No pair passed the cointegration test after we corrected for all 4,950 comparisons. A strategy that required this stronger evidence stayed in cash. The quarterly experiment above used the less restrictive, unadjusted test.
 
-In a separate screen using 2021–22 prices, daily returns were more closely correlated within sectors than across them (median 0.45 versus 0.36). Yet no pair passed the [cointegration test](https://doi.org/10.2307/1913236) after correcting for 4,950 comparisons. A strategy requiring that evidence of a stable price relationship stayed in cash.
+The notebook uses historical prices through December 2024. The raw quotes aren’t bundled, so the local example uses 24 simulated stocks.
 
-We also tried trading the five most correlated eligible pairs in each group, with thresholds chosen in 2023. In 2024, the same-sector basket lost 4.16% after fees. The cross-sector basket gained 0.42%, but doubling fees from 15 to 30 basis points per leg turned that into a 1.27% loss.
-
-[Read the notebook](study.ipynb) · [View the sector correlation maps](sector-correlations.png) · [See execution assumptions](METHODS.md#quarterly-experiment)
-
-## Quick start
-
-From the project directory in a Python 3.13 virtual environment:
-
-```sh
-python -m pip install -r requirements.txt
-python -B replay.py
-```
-
-This runs the notebook on 24 simulated stocks and leaves the saved historical results intact.
-
-## Data
-
-We used daily quotations from Business Recorder (KhiStocks), sector classifications and corporate action notices from the Pakistan Stock Exchange, and PSXData for a cross-check. The raw quotes are not included. See the [historical input format](METHODS.md#data), [run instructions](METHODS.md#run-locally) and [corporate action ledger](actions.csv).
+[Notebook](study.ipynb) · [Trading rules](METHODS.md#quarterly-experiment) · [Data](METHODS.md#data) · [Run a simulated example](METHODS.md#run-locally) · [Sector correlations](sector-correlations.png)
